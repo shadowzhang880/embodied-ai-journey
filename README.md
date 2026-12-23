@@ -28,7 +28,8 @@
 
 - [x] **Day 1 · 2026-12-22**：Ubuntu 22.04.5 LTS + `open-vm-tools-desktop`，完成干净快照
 - [x] **Day 2 · 2026-12-23**：ROS2 Humble 安装完成；`turtlesim` + `turtle_teleop_key` 跑通；`demo_nodes_cpp` talker / listener 通信验证通过
-- [ ] **Day 3 · 2026-12-24**：C++ 引用与内存分区；写 3 个小程序；建仓库（就是这里）
+- [x] **加练 · 2026-12-23**：独立编写并运行 C++ talker（`cpp01_topic` / `talker_node_cpp`），每秒向 `/chatter` 发布 `hello world! N`，`ros2 topic echo` 验证通过 → 源码见 [stage1/ros2_ws/src/cpp01_topic](stage1/ros2_ws/src/cpp01_topic)
+- [ ] **Day 3 · 2026-12-24**：C++ 引用与内存分区；写 3 个小程序
 
 > 当前阶段每天最低 1.5 小时，目标 2 小时：90 分钟主任务 + 30 分钟加练。
 

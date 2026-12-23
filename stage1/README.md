@@ -6,7 +6,9 @@
 stage1/
 ├── cpp/          # 每天一个 .cpp：day03_refs.cpp、day04_robot_class.cpp ...
 ├── notes/        # 笔记、故障库、截图说明
-└── ros2_ws/      # ROS2 工作空间；只提交 src/ 下的源码，build/install/log 已被 .gitignore 忽略
+├── ros2_ws/      # ROS2 工作空间；只提交 src/ 下的源码，build/install/log 已被 .gitignore 忽略
+│   └── src/
+│       └── cpp01_topic/   # 已入库：C++ talker 包（package.xml / CMakeLists.txt / src）
 ```
 
 ## 命名

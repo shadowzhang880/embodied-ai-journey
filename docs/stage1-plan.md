@@ -67,6 +67,8 @@
 
 - [ ] W1（12/22–12/27）：环境 + 引用/类 + 3 个 C++ 练习
 - [ ] W2（12/28–1/3）：STL + 模板 + C++ talker/listener
+  - [x] 提前完成：C++ talker（`cpp01_topic`，`2026-12-23`，`ros2 topic echo /chatter` 已验证）
+  - [ ] 待完成：STL / 模板、C++ listener、README 与总结
 - [ ] W3（1/4–1/10）：service / param / action + C++11
 - [ ] W4（1/11–1/17）：launch + 多文件工程 + v1.0
 - [ ] W5（1/18–1/24）：线代 + TF2

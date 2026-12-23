@@ -17,6 +17,7 @@
 - `turtlesim` + `turtle_teleop_key` 跑通；`demo_nodes_cpp` talker / listener 通信验证通过
 - 故障库：① 3D 加速黑屏 → 关闭 3D；② `ros2: command not found` → `source ~/.bashrc`
 - 打快照 `ros2-humble-clean`
+- **加练（提前完成 W2 发布方）**：在 `~/ros2_ws/src/cpp01_topic` 写 `demo01_talker_str.cpp`；`colcon build` 通过；`ros2 run cpp01_topic demo01_talker_str` 每秒输出 `Publishing: 'hello world! N'`，`ros2 topic echo /chatter` 验证通过
 - 明天：C++ 引用与内存分区，3 个小程序，首次 push
 
 ### 2026-12-24 · Day 3（待填）
