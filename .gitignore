@@ -1,0 +1,44 @@
+# Build outputs
+build/
+install/
+log/
+devel/
+.cache/
+compile_commands.json
+
+# C/C++ binaries and objects
+*.o
+*.obj
+*.a
+*.so
+*.out
+*.exe
+*.pdb
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# ROS2 / robotics data (do not commit large rosbags)
+*.bag
+*.db3
+*.mcap
+*.db3-wal
+*.db3-shm
+
+# IDE / OS
+.vscode/*
+!.vscode/settings.json.example
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets and local notes
+.env
+*.key
+*.pem
+secrets/
+private/

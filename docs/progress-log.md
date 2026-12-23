@@ -1,0 +1,39 @@
+# 学习日志
+
+> 每天 1 条，不超过 5 行；每周末 1 条复盘。只记录：做了什么、卡在哪、怎么修、明天第一件事。
+
+## 2026-12
+
+### 2026-12-22 · Day 1
+
+- 装好 Ubuntu 22.04.5 LTS + `open-vm-tools-desktop`，完成系统更新
+- 遇到重启黑屏：关闭 VMware 的“加速 3D 图形”后恢复
+- 打快照 `clean-ubuntu`
+- 明天：装 ROS2 Humble，跑小乌龟和 talker/listener
+
+### 2026-12-23 · Day 2
+
+- 鱼香ROS 一键安装 ROS2 Humble 桌面版（小白模式），环境变量写入 `~/.bashrc`
+- `turtlesim` + `turtle_teleop_key` 跑通；`demo_nodes_cpp` talker / listener 通信验证通过
+- 故障库：① 3D 加速黑屏 → 关闭 3D；② `ros2: command not found` → `source ~/.bashrc`
+- 打快照 `ros2-humble-clean`
+- 明天：C++ 引用与内存分区，3 个小程序，首次 push
+
+### 2026-12-24 · Day 3（待填）
+
+- 看：
+- 做：
+- 交：
+- 卡点 / 修复：
+- 明天第一件事：
+
+## 每周复盘模板
+
+### Week X（日期）
+
+- 本周完成：
+- 最难的报错 / 怎么定位：
+- 不看教程写出的代码：
+- 没完成的交付 / 原因：
+- 下周要砍掉：
+- 离 Gate 1 还差：
