@@ -20,13 +20,14 @@
 - **加练（提前完成 W2 发布方）**：在 `~/ros2_ws/src/cpp01_topic` 写 `demo01_talker_str.cpp`；`colcon build` 通过；`ros2 run cpp01_topic demo01_talker_str` 每秒输出 `Publishing: 'hello world! N'`，`ros2 topic echo /chatter` 验证通过
 - 明天：C++ 引用与内存分区，3 个小程序，首次 push
 
-### 2026-12-24 · Day 3（待填）
+### 2026-12-24 · Day 3
 
-- 看：
-- 做：
-- 交：
-- 卡点 / 修复：
-- 明天第一件事：
+- **看**：黑马 C++ 内存分区（全局区 / 栈区 / 堆区 / `new`）+ 引用（基本语法 / 注意事项 / 引用做函数参数）
+- **做**：在 `~/cpp_learning/day03/day03_refs.cpp` 独立默写、编译并运行：`swapByValue` vs `swapByRef`、`addOneValue` vs `addOneRef`、`new/delete` 与 `new[]/delete[]`
+- **交**：三段输出全部符合预期 —— `swapByValue` 不交换、`swapByRef` 交换；`addOneValue` 后 n=10 且 `&x != &n`，`addOneRef` 后 n=11 且 `&x == &n`；释放后 p / arr 为 0
+- **卡点 / 修复**：理解了值传递/引用传递的栈帧差异、`arr[i] == *(arr+i)`、`std::cout` vs `cout`；无未解决报错
+- **笔记**：`stage1/notes/2026-12-24_refs.md`
+- **明天第一件事**：Day 4 类和对象，写 `Robot` 类（构造 / 析构 / 拷贝构造）
 
 ## 每周复盘模板
 
