@@ -4,12 +4,13 @@
 > 时间：**每天 1.5 小时是底线，2 小时是目标**（90 分钟主任务 + 30 分钟加练）
 > 阶段定位：不碰 VLA / 强化学习 / 论文；不买机械臂；不报付费班。只做三件事：C++ 能写、ROS2 能跑、项目能讲。
 
-## 0. 当前进度（2026-12-24 晚）
+## 0. 当前进度（2026-12-25 晚）
 
 - [x] **Day 1 · 12/22**：Ubuntu 22.04.5 LTS + `open-vm-tools-desktop` + 干净快照 `clean-ubuntu`
 - [x] **Day 2 · 12/23**：ROS2 Humble（桌面版）安装；`turtlesim` + `turtle_teleop_key`；`demo_nodes_cpp` talker / listener 验证；快照 `ros2-humble-clean`；另提前独立写出 C++ talker `cpp01_topic`
 - [x] **Day 3 · 12/24**：C++ 引用与内存分区；独立完成 `stage1/cpp/day03_refs.cpp`（值传递 / 引用传递 / `new/delete`）；笔记 `stage1/notes/2026-12-24_refs.md`
-- [ ] **Day 4 · 12/25**：C++ 类和对象（构造 / 析构 / 拷贝构造）；写 `Robot` 类
+- [x] **Day 4 · 12/25**：C++ 类和对象（封装 / 构造 / 析构 / 拷贝构造）；独立完成 `stage1/cpp/day04_robot_class.cpp`（`Robot` 类 4 个生命周期实验）；笔记 `stage1/notes/2026-12-25_class.md`
+- [ ] **Day 5 · 12/26**：继承 / 多态 / 虚函数；写 `Sensor` / `Lidar` / `Camera`
 
 > 已掌握：VMware + Ubuntu 22.04、`ros2 run`、节点/话题的感性认识、`ros2 node list` / `ros2 topic list`。
 > 已踩坑并解决：VMware 3D 加速导致重启黑屏（关闭“加速 3D 图形”）；`ros2: command not found`（`source ~/.bashrc`）。
@@ -70,7 +71,7 @@
   - [x] Day 1 12/22：环境 + 快照
   - [x] Day 2 12/23：ROS2 + turtlesim + talker/listener（另提前写 C++ talker）
   - [x] Day 3 12/24：引用与内存分区 + `day03_refs.cpp`（3 段程序独立完成）
-  - [ ] Day 4 12/25：类和对象，写 `Robot` 类
+  - [x] Day 4 12/25：类和对象，`day04_robot_class.cpp`（`Robot` 类：构造 / 拷贝构造 / 析构 / 生命周期实验）
   - [ ] Day 5 12/26：继承 / 多态 / 虚函数，写 `Sensor` / `Lidar` / `Camera`
   - [ ] Day 6 12/27：周复盘 + 10 条 Linux 命令 + 学院消息
 - [ ] W2（12/28–1/3）：STL + 模板 + C++ talker/listener

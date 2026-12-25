@@ -29,6 +29,15 @@
 - **笔记**：`stage1/notes/2026-12-24_refs.md`
 - **明天第一件事**：Day 4 类和对象，写 `Robot` 类（构造 / 析构 / 拷贝构造）
 
+### 2026-12-25 · Day 4
+
+- **看**：黑马 C++ 封装（属性和行为、访问权限、class 与 struct 区别、成员属性私有化）+ 对象的初始化和清理（构造 / 析构、构造函数分类及调用、拷贝构造调用时机、构造函数调用规则）
+- **做**：在 `~/cpp_learning/day04/day04_robot_class.cpp` 独立完成 `Robot` 类（`name_` / `battery_`、构造 / 拷贝构造 / 析构、`move` / `charge` / `status() const`），并做 4 个生命周期实验：栈对象、拷贝构造、`{}` 作用域、`new/delete`
+- **交**：用 `g++ -std=c++17 -Wall -Wextra -O0 -g` 编译通过；输出显示构造 / 拷贝构造 / 析构顺序正确；`r2` 移动后 `r1` 不受影响
+- **卡点 / 修复**：确认 `Robot r2 = r1;` 调用拷贝构造（不是赋值）；拷贝构造参数必须 `const Robot&`；栈对象逆序析构；成员函数 `const` 语义
+- **笔记**：`stage1/notes/2026-12-25_class.md`；代码使用 `using namespace std;`（单文件练习）
+- **明天第一件事**：Day 5 继承与多态、虚函数，写 `Sensor` / `Lidar` / `Camera`
+
 ## 每周复盘模板
 
 ### Week X（日期）
