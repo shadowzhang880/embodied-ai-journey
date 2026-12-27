@@ -38,6 +38,15 @@
 - **笔记**：`stage1/notes/2026-12-25_class.md`；代码使用 `using namespace std;`（单文件练习）
 - **明天第一件事**：Day 5 继承与多态、虚函数，写 `Sensor` / `Lidar` / `Camera`
 
+### 2026-12-26 · Day 5
+
+- **看**：黑马 C++ 继承（基本语法、继承方式、继承中构造和析构顺序、同名成员处理）+ 多态（基本概念、纯虚函数和抽象类、虚析构和纯虚析构）
+- **做**：在 `~/cpp_learning/day05/day05_sensor_poly.cpp` 独立完成 `Sensor` 抽象基类 + `Lidar` / `Camera` 子类：纯虚 `read() const`、`override`、虚析构、`protected name_`；完成 4 组实验（直接调用、基类引用、基类指针管理堆对象、基类指针数组循环）
+- **交**：`g++ -std=c++17 -Wall -Wextra -O0 -g` 编译通过；输出显示构造由基到子、析构由子到基；基类指针/引用调用到子类 `read()`；`delete Sensor*` 同时执行子类与基类析构
+- **卡点 / 修复**：理解多态三条件、纯虚函数使类成为抽象类、`virtual` 析构的必要性、`override` 与 `const` 签名一致；无未解决报错
+- **笔记**：`stage1/notes/2026-12-26_inheritance_poly.md`
+- **明天第一件事**：Day 6 周复盘 + 10 条 Linux 命令 + 学院消息 + 2027 暑期实习目标表
+
 ## 每周复盘模板
 
 ### Week X（日期）
