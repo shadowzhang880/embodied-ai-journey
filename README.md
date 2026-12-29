@@ -21,6 +21,7 @@
 ## 当前阶段：阶段一（进行中）
 
 - 详细执行清单：[docs/stage1-plan.md](docs/stage1-plan.md)
+- AI 辅助学习协议（以“能干活”为验收）：[docs/ai-learning-protocol.md](docs/ai-learning-protocol.md)
 - 代码与笔记目录：[stage1/](stage1/)
 - 学习日志：[docs/progress-log.md](docs/progress-log.md)
 
