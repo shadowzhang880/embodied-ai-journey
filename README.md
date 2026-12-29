@@ -32,9 +32,13 @@
 - [x] **Day 3 · 2026-12-24**：C++ 引用与内存分区；独立完成 `day03_refs.cpp`（swap 值/引用对比、addOne 值/引用对比、`new/delete` 与 `new[]/delete[]`）→ [stage1/cpp/day03_refs.cpp](stage1/cpp/day03_refs.cpp) · 笔记 [2026-12-24_refs.md](stage1/notes/2026-12-24_refs.md)
 - [x] **Day 4 · 2026-12-25**：类和对象（封装 / 构造 / 析构 / 拷贝构造 / `const` 成员函数）；独立完成 `day04_robot_class.cpp`，观察 4 种生命周期（栈、拷贝、作用域、堆）→ [stage1/cpp/day04_robot_class.cpp](stage1/cpp/day04_robot_class.cpp) · 笔记 [2026-12-25_class.md](stage1/notes/2026-12-25_class.md)
 - [x] **Day 5 · 2026-12-26**：继承 / 多态 / 虚函数；独立完成 `day05_sensor_poly.cpp`（抽象基类 `Sensor` + `Lidar` / `Camera`，基类引用与指针多态、虚析构）→ [stage1/cpp/day05_sensor_poly.cpp](stage1/cpp/day05_sensor_poly.cpp) · 笔记 [2026-12-26_inheritance_poly.md](stage1/notes/2026-12-26_inheritance_poly.md)
-- [ ] **Day 6 · 2026-12-27**：W1 复盘 + 10 条 Linux 命令 + ROS2 计算图 + 学院消息 + 2027 暑期实习目标表
+- [ ] **Day 6 · 2026-12-27**：W1 复盘 + 10 条 Linux 命令 + ROS2 计算图 + 学院消息 + 2027 暑期实习目标表（复盘暂缓，其余按空档补）
+- [x] **W2 Day 1 · 2026-12-29 提交**：STL `string` / `vector` + `sort`；独立完成 `stl_vector.cpp`（`vector<Robot>` 排序、`count_if`、`string::find`）→ [stage1/cpp/stl_vector.cpp](stage1/cpp/stl_vector.cpp) · 笔记 [2026-12-28_stl_vector.md](stage1/notes/2026-12-28_stl_vector.md)
+- [ ] **W2 Day 2 · 2026-12-30**：STL `map` / `unordered_map` + `pair`；写 `stl_map.cpp`（由 12/29 顺延）
 
 > 当前阶段每天最低 1.5 小时，目标 2 小时：90 分钟主任务 + 30 分钟加练。
+>
+> 本地环境：Windows VS Code + MSYS2 UCRT64 `g++ 15.2` / `gdb 16.3` 写纯 C++；Ubuntu 22.04 虚拟机（ROS2 Humble）做 ROS2 部分。
 
 ## 目录结构
 

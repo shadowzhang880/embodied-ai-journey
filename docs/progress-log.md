@@ -47,6 +47,15 @@
 - **笔记**：`stage1/notes/2026-12-26_inheritance_poly.md`
 - **明天第一件事**：Day 6 周复盘 + 10 条 Linux 命令 + 学院消息 + 2027 暑期实习目标表
 
+### 2026-12-28 ~ 12-29 · W2 Day 1（stl_vector）
+
+- **看**：黑马 STL `string` / `vector`（20 vector 内置类型、21 vector 自定义类型、26 string 查找替换、35 数据存取为主；23/24/25/31/32/33/34 按需 2 倍速扫）
+- **做**：在 Windows VS Code（MSYS2 UCRT64 `g++ 15.2` + `gdb 16.3`）完成 `stage1/cpp/stl_vector.cpp`：`struct Robot`、`vector<Robot>` 5 个元素、range-for 遍历、`sort` + lambda 按电量降序（电量相同按名字升序）、`count_if` 统计电量 < 30、`string::find` 筛选名字含 `Bot`
+- **交**：代码与参考版一致；输出 5 条机器人排序为 LidarBot 92 → Walker 80 → Scout 50 → Cargo 35 → CameraBot 18；低电量数量 1；含 Bot 的名字 LidarBot / CameraBot
+- **环境**：Windows VS Code + C/C++ 扩展 + MSYS2 UCRT64 g++/gdb 配置完成（`.vscode` 本机配置，不提交）；ROS2 仍在 Ubuntu 虚拟机
+- **调整**：12/29 的 `map` 任务顺延到 12/30；12/27 周复盘暂缓
+- **明天第一件事**：`map` 基本概念、`pair`、`insert` / `find` / `count` / `erase`，写 `stl_map.cpp`
+
 ## 每周复盘模板
 
 ### Week X（日期）
